@@ -1,0 +1,42 @@
+body {
+    background-color: coral;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.container {
+    width:800px;
+    margin:auto;
+    background: cornsilk;
+}
+
+.header {
+    padding: 15px;
+}
+
+.header ul li {
+    display:inline-block;
+    margin-top: -20px;
+    margin-right: 20px;
+}
+
+.header a{
+    text-decoration-style: none;
+    color: darksalmon;
+    font-weight: bold;
+}
+
+.isi{
+    padding: 15px;
+}
+
+.isi .penuliss{
+    margin-top: -15px;
+    font-size:9pt;
+}
+
